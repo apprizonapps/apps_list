@@ -1,5 +1,10 @@
 [
   {
+    "name": "Arrow Puzzle",
+    "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/arrowpuzzle.png",
+    "url": "com.arrowpuzzle.arrowescape.brain.puzzle.game.arrowmax"
+  },
+  {
     "name": "Web Scanner",
     "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/webscanner.png",
     "url": "com.apprizonapps.wptool.whatsweb.webscanner.whatapps.dualapp.stylishfonts.directchat"
