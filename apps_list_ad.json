@@ -1,5 +1,10 @@
 [
   {
+    "name": "Fluffy Merge",
+    "logo": "https://play-lh.googleusercontent.com/pcsb/AEecphYtFp0AEF79DUb4VxXViJNU5qiBf9a8zdHmAyScYw2L2oQ9ZBYFm9xfz71apTyCif8V0yVjfNjbQXdXcpkTcILHkjowOA=w240-h480",
+    "url": "com.fluffymerge.original2048.puzzle2048.merge.fluffygame.fluffy2048"
+  },
+  {
     "name": "Arrow Puzzle",
     "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/arrowpuzzle.png",
     "url": "com.arrowpuzzle.arrowescape.brain.puzzle.game.arrowmax"
@@ -10,13 +15,13 @@
     "url": "com.apprizonapps.wptool.whatsweb.webscanner.whatapps.dualapp.stylishfonts.directchat"
   },
   {
-    "name": "Direct Chat",
-    "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/directchat.png",
-    "url": "com.skinnovations.directchat.clicktochat.directchattoolsforwhatsapp"
-  },
-  {
     "name": "Reels Download",
     "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/reeldownloader.png",
     "url": "com.apprizonapps.reelsdownloader.reelvideosaver.reeldownload.reelsaver.allvideodownloader"
+  },
+  {
+    "name": "Direct Chat",
+    "logo": "https://raw.githubusercontent.com/apprizonapps/apps_list/refs/heads/main/app-assets/directchat.png",
+    "url": "com.skinnovations.directchat.clicktochat.directchattoolsforwhatsapp"
   }
 ]
